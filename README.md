@@ -8,7 +8,7 @@ cinematic showreels, and event coverage.
 
 Built with Vite, React, TypeScript, Tailwind CSS, and GSAP scroll animations.
 
-**Live site:** <https://anthonyhinojosa77.github.io/coastal-vista-redesign/>
+**Live site:** <https://thelabguyamh.github.io/coastal-vista-redesign/>
 
 ## Local development
 
